@@ -1,0 +1,85 @@
+# Newer publications first. Featured ranks determine the home page order.
+- title: "KnitID: Machine-Knitted RFID Antennas for Battery-Free Authentication, Localization and Interaction"
+  authors: Weiye Xu, Yue Xu, Devin Murphy, Sen Zhang, Te-Yen Wu, and Yiyue Luo
+  venue: ACM UIST (Companion Poster)
+  year: 2026
+  url: https://doi.org/10.1145/3830397.3841804
+
+- title: Machine-knitted magnetoactive textiles for wireless charging, biomechanical sensing, and haptic feedback
+  authors: Devin Murphy, Sen Zhang, Justin Yuhang Sun, Ghovindo Siadari, Yuxuan Miao, Weiye Xu, Jungwon Choi, and Yiyue Luo
+  venue: npj Flexible Electronics
+  year: 2026
+  url: https://doi.org/10.1038/s41528-026-00663-0
+  note: Devin Murphy, Sen Zhang, and Justin Yuhang Sun contributed equally.
+  featured: 3
+
+- title: Weft-Backed Cooling Fabric for Personal Thermal and Moisture Management
+  authors: Ying Tang, Zehua Ren, Kai Huang, Sen Zhang, and Jianli Liu
+  venue: ACS Applied Materials & Interfaces
+  year: 2026
+  url: https://doi.org/10.1021/acsami.6c12312
+
+- title: "MagBall: Magnetic Rollerball for Multi-Scale Contact Interactions on Diverse Surfaces"
+  authors: Chankyu (Charlie) Han, Yuxuan Miao, Sen Zhang, and Yiyue Luo
+  venue: ACM CHI
+  year: 2026
+  url: https://doi.org/10.1145/3772318.3791366
+
+- title: Dual-driven magnetic nanocomposites enabling universal adsorption of perfluorocarboxylic acids (PFCAs) across ultrashort to long chains
+  authors: Xu Zhao, Haodong Bi, Sen Zhang, Tingxia Wang, Lihui An, Bo Zhu, Hongbo Wang, and Jianli Liu
+  venue: Journal of Colloid and Interface Science
+  year: 2026
+  url: https://doi.org/10.1016/j.jcis.2026.140139
+
+- title: "MagTex: Machine-Knitted Magnetoactive Textiles for Bidirectional Human-Machine Interface"
+  authors: Sen Zhang, Yuxuan Miao, Jazlin Taylor, and Yiyue Luo
+  venue: ACM UIST
+  year: 2025
+  url: https://doi.org/10.1145/3746059.3747648
+  project_url: https://jsenz7.github.io/MagTex/
+  award: Best Paper Honorable Mention
+  award_url: https://uist.acm.org/2025/awards/
+  featured: 1
+
+- title: 3D-Printed Soft Magnetoactive Origami Actuators
+  authors: Sen Zhang, Yuan Li, Zimeng Li, Nabil Chedid, Peiqi Zhang, Ke Cheng, and Xiaomeng Fang
+  venue: Advanced Functional Materials
+  year: 2025
+  url: https://doi.org/10.1002/adfm.202516404
+  featured: 2
+
+- title: Chemoenzymatic Synthesis of Epoxidized Cottonseed Oil as a Sustainable PVC Plasticizer
+  authors: Chelan West, Caeden West, Sen Zhang, Xiaomeng Fang, Kenneth Greeson, Renuka Dhandapani, Mary Ankeny, Sonja Salmon, and Jialong Shen
+  venue: ACS Applied Polymer Materials
+  year: 2025
+  url: https://doi.org/10.1021/acsapm.5c00130
+
+- title: Research on the PFAS release and migration behavior of multi-layer outdoor jacket fabrics
+  authors: Xu Zhao, Sen Zhang, Zhubing Hu, Zehua Ren, Tingxia Wang, Bo Zhu, Lihui An, Hongbo Wang, and Jianli Liu
+  venue: Journal of Hazardous Materials
+  year: 2025
+  url: https://doi.org/10.1016/j.jhazmat.2025.137218
+
+- title: 3D-Printed Hydrogel Filter for Biocatalytic CO₂ Capture
+  authors: Sen Zhang, Jialong Shen, Peiqi Zhang, Thomas B. H. Schroeder, Jiahui Chen, Casey Carnevale, Sonja Salmon, and Xiaomeng Fang
+  venue: Advanced Materials Technologies
+  year: 2024
+  url: https://doi.org/10.1002/admt.202400025
+
+- title: "Plant protein fibers obtained by microfluidic spinning technology: An insight into the fabrication, characterization, and digestive characteristics"
+  authors: Ren Li, Yulin Feng, Sen Zhang, Huijuan Zhang, and Jing Wang
+  venue: Food Bioscience
+  year: 2024
+  url: https://doi.org/10.1016/j.fbio.2024.104248
+
+- title: Carbonic Anhydrase Enhanced UV-Crosslinked PEG-DA/PEO Extruded Hydrogel Flexible Filaments and Durable Grids for CO₂ Capture
+  authors: Jialong Shen, Sen Zhang, Xiaomeng Fang, and Sonja Salmon
+  venue: Gels
+  year: 2023
+  url: https://doi.org/10.3390/gels9040341
+
+- title: Advances in 3D Gel Printing for Enzyme Immobilization
+  authors: Jialong Shen, Sen Zhang, Xiaomeng Fang, and Sonja Salmon
+  venue: Gels
+  year: 2022
+  url: https://doi.org/10.3390/gels8080460

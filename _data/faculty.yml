@@ -1,0 +1,27 @@
+appointment:
+  title: Postdoctoral Research Associate
+  institution: Washington State University
+  location: Pullman, WA
+  start: Sep 2026
+linkedin: https://www.linkedin.com/in/sen-zhang-99b6a617b
+scholar: https://scholar.google.com/citations?user=-WPXaj8AAAAJ&hl=en
+orcid: https://orcid.org/0009-0005-3979-0008
+lab: https://yyueluo.com/
+magtex: https://jsenz7.github.io/MagTex/
+multisensknit: https://ece.uw.edu/spotlight/uw-ece-efp-2026-26-fellows/
+navigation:
+  - key: home
+    label: About
+    url: /
+  - key: research
+    label: Research
+    url: /research/
+  - key: publications
+    label: Publications
+    url: /publications/
+  - key: teaching
+    label: Teaching
+    url: /teaching/
+  - key: cv
+    label: CV
+    url: /cv/

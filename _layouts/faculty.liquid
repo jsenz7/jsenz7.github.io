@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="{{ site.lang | default: 'en' }}">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% if page.nav_key == 'home' %}{{ site.title }} | Smart Textiles and Soft Robotics{% else %}{{ page.title }} | {{ site.title }}{% endif %}</title>
+    {% assign description = page.description | default: site.description %}
+    <meta name="description" content="{{ description | escape }}">
+    <link rel="canonical" href="{{ page.canonical_path | default: page.url | absolute_url }}">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="{% if page.nav_key == 'home' %}{{ site.title }}{% else %}{{ page.title }} | {{ site.title }}{% endif %}">
+    <meta property="og:description" content="{{ description | escape }}">
+    <meta property="og:url" content="{{ page.canonical_path | default: page.url | absolute_url }}">
+    <meta property="og:image" content="{{ '/assets/faculty/sen-zhang.jpg' | absolute_url }}">
+    <meta name="theme-color" content="#f8f7f1">
+    {% if page.redirect_to %}
+      <meta http-equiv="refresh" content="0; url={{ page.redirect_to | relative_url }}">
+    {% endif %}
+    <link rel="stylesheet" href="{{ '/assets/faculty/site.css' | relative_url }}">
+  </head>
+  <body{% if page.nav_key == 'home' %} class="home"{% endif %}>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="wordmark" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+        <nav class="site-nav" aria-label="Main navigation">
+          {% for item in site.data.faculty.navigation %}
+            <a href="{{ item.url | relative_url }}"{% if page.nav_key == item.key %} aria-current="page"{% endif %}>{{ item.label }}</a>
+          {% endfor %}
+        </nav>
+      </div>
+    </header>
+    <main id="main" class="wrap" tabindex="-1">
+      {{ content }}
+    </main>
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <div>
+          <a class="wordmark" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+          <p>{{ site.data.faculty.appointment.institution }} · {{ site.data.faculty.appointment.location }}</p>
+        </div>
+        <div class="footer-links">
+          <a href="{{ site.data.faculty.linkedin }}">LinkedIn</a>
+          <a href="{{ site.data.faculty.scholar | escape }}">Google Scholar</a>
+          <a href="{{ site.data.faculty.orcid }}">ORCID</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

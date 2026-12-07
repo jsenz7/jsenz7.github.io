@@ -1,84 +1,85 @@
 ---
-layout: about
+layout: faculty
 title: About
 permalink: /
-subtitle: "<a href='#'>Postdoctoral Scholar, UW ECE</a> · Smart Textiles · Soft Robotics · Advanced Manufacturing"
-
-profile:
-  align: right
-  image: sen.jpg
-  image_circular: false
-
-selected_papers: true
-social: true
-
-announcements:
-  enabled: true
-  scrollable: true
-  limit: 5
-
-latest_posts:
-  enabled: true
-  scrollable: true
-  limit: 3
+nav_key: home
 ---
+<section class="hero" aria-labelledby="home-title">
+  <div class="hero-copy">
+    <p class="eyebrow">{{ site.data.faculty.appointment.title }} · {{ site.data.faculty.appointment.institution }}</p>
+    <h1 id="home-title">Sen Zhang</h1>
+    <p class="hero-statement">Applied researcher of all-textile sensors and actuators for Physical AI and telehealth.</p>
+    <p class="hero-bio">I combine digital knitting, functional materials, and wearable electronics to build systems that sense movement and deliver tactile feedback.</p>
+    <div class="hero-actions">
+      <a class="button" href="{{ '/cv/' | relative_url }}">View CV <span aria-hidden="true">↗</span></a>
+      <a class="text-link" href="{{ site.data.faculty.scholar | escape }}">Google Scholar <span aria-hidden="true">↗</span></a>
+      <a class="text-link" href="{{ site.data.faculty.linkedin }}">LinkedIn <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+  <figure class="portrait">
+    <img src="{{ '/assets/faculty/sen-zhang.jpg' | relative_url }}" alt="Portrait of Sen Zhang" width="960" height="960" fetchpriority="high">
+  </figure>
+</section>
 
-I’m **Sen Zhang (张森)** — a researcher and engineer working at the intersection of **smart textiles**, **soft robotics**, and **advanced manufacturing**. I am currently a **Postdoctoral Scholar** in Electrical & Computer Engineering at the University of Washington, working with [Prof. Yiyue Luo](https://people.ece.uw.edu/luo_yiyue/index.html). I completed my Ph.D. at the Wilson College of Textiles, North Carolina State University, working with [Prof. Xiaomeng Fang](https://textiles.ncsu.edu/people/xfang3/).
+<section class="home-section" aria-labelledby="research-title">
+  <div class="section-heading">
+    <h2 id="research-title">Selected research</h2>
+    <a class="text-link" href="{{ '/research/' | relative_url }}">All research <span aria-hidden="true">↗</span></a>
+  </div>
+  <div class="research-grid">
+    <article class="project-feature">
+      <a class="project-image" href="{{ site.data.faculty.magtex }}" aria-label="Visit the MagTex project">
+        <img src="{{ '/assets/faculty/magtex.jpg' | relative_url }}" alt="MagTex components alongside a gesture-sensing sleeve, a Braille glove, and a knee brace" width="912" height="288">
+      </a>
+      <div class="feature-copy">
+        <p class="eyebrow">ACM UIST 2025 · Honorable Mention</p>
+        <h3><a href="{{ site.data.faculty.magtex }}">MagTex</a></h3>
+        <p>Machine-knitted magnetoactive textiles that sense motion and provide localized haptic feedback in the same fabric.</p>
+        <div class="inline-links">
+          <a href="{{ site.data.faculty.magtex }}">Project <span aria-hidden="true">↗</span></a>
+          <a href="https://doi.org/10.1145/3746059.3747648">Paper <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </article>
+    <div class="project-stack">
+      <article class="project-summary">
+        <p class="eyebrow">Wearable rehabilitation</p>
+        <h3><a href="{{ '/research/#multisensknit' | relative_url }}">MultiSensKnit</a></h3>
+        <p>A knitted sleeve that combines muscle activity, tissue impedance, and joint-angle sensing for upper-limb rehabilitation assessment.</p>
+        <a class="text-link" href="{{ '/research/#multisensknit' | relative_url }}">Research overview <span aria-hidden="true">↗</span></a>
+      </article>
+      <article class="project-summary">
+        <p class="eyebrow">Soft robotics</p>
+        <h3><a href="{{ '/research/#soft-origami' | relative_url }}">Soft origami actuators</a></h3>
+        <p>3D-printed magnetic films drive foldable structures for untethered soft actuation.</p>
+        <a class="text-link" href="https://doi.org/10.1002/adfm.202516404">Paper <span aria-hidden="true">↗</span></a>
+      </article>
+    </div>
+  </div>
+</section>
 
-My work focuses on creating the smart garment capable of measuring biosignals, while also enabling feedback and closed-loop interaction. I design wearable systems that are soft, comfortable, manufacturable at scale, and suitable for long-term use for healthcare.
+<section class="home-section" aria-labelledby="publications-title">
+  <div class="section-heading">
+    <h2 id="publications-title">Selected publications</h2>
+    <a class="text-link" href="{{ '/publications/' | relative_url }}">Publications <span aria-hidden="true">↗</span></a>
+  </div>
+  {% assign highlights = site.data.faculty_publications | where_exp: 'paper', 'paper.featured' | sort: 'featured' %}
+  <ul class="publication-list">
+    {% for paper in highlights %}
+      <li class="publication-item">
+        <p class="publication-venue">{{ paper.venue }} · {{ paper.year }}</p>
+        <h3 class="publication-title"><a href="{{ paper.url }}">{{ paper.title | escape }}</a></h3>
+        <p class="publication-authors">{{ paper.authors | escape | replace: 'Sen Zhang', '<strong>Sen Zhang</strong>' }}</p>
+      </li>
+    {% endfor %}
+  </ul>
+</section>
 
-I am particularly interested in bridging advanced textile and polymer manufacturing with human–computer interaction, neurorehabilitation, assistive technologies, and soft robotics.
-
-
-
-
-
----
-
-## 🔬 Research Directions
-
-- **Multimodal smart textiles (EMG, EIT, motion sensing)**  
-  Integrating impedance tomography, muscle sensing, and kinematic tracking into knitted fabrics for real-time physiological monitoring.
-
-- **Magnetoactive and haptic textiles**  
-  Designing knitted electromagnets and magnetoactive fibers that provide programmable tactile feedback.
-
-- **Wearable systems for rehabilitation**  
-  Creating soft, portable systems enabling at-home physical therapy and remote motor assessment.
-
-- **Soft robotic / textile electromechanical actuation**  
-  Exploring knitted coils, soft magnetic actuators, and textile-driven robotic mechanisms.
-
----
-
-## 🚀 Current Projects
-
-### **MultiSensKnit**  
-A multimodal smart textile sleeve integrating EMG, EIT, motion sensing, and pressure feedback for **in-home upper-limb rehabilitation**.
-
-### **MagTex**  
-A machine-knitted magnetoactive textile enabling **bidirectional interaction**: sensing deformation while producing tunable haptic feedback.
-
----
-
-## 🧩 Entrepreneurship
-
-I am part of the **UW ECE Entrepreneurial Fellows Program**, where I translate textile-based sensing systems into emerging health-tech products. My commercialization work includes:
-
-- **NSF I-Corps**  
-- **Customer discovery with clinicians, therapists, and industry experts**  
-- **A provisional patent on multimodal textile sensing systems**
-
-My long-term goal is to bring clinically meaningful, comfortable, and scalable textile sensing systems into everyday rehabilitation and wellness applications.
-
----
-
-## 🌐 Links
-
-- [GitHub](https://github.com/jsenz7)  
-- [Google Scholar](https://scholar.google.com/citations?hl=en&user=-WPXaj8AAAAJ)  
-- [LinkedIn](https://www.linkedin.com/in/sen-zhang-99b6a617b/)  
-
----
-
-Feel free to reach out if you’d like to collaborate on smart textiles, sensing systems, or rehabilitation technologies.
+<section class="home-section background" aria-labelledby="background-title">
+  <h2 id="background-title">Background</h2>
+  <div>
+    <p>Before joining Washington State University, I was a Postdoctoral Scholar in the University of Washington’s <a href="{{ site.data.faculty.lab }}">Wearable Intelligence Lab</a>, where I worked with Yiyue Luo, and a Postdoctoral Entrepreneurship Fellow at UW CoMotion. I earned my Ph.D. in Fiber and Polymer Science at NC State’s Wilson College of Textiles, where I worked with Xiaomeng Fang.</p>
+    <p>My teaching and mentoring focus on hands-on textile fabrication, prototyping, and experimental design.</p>
+    <a class="text-link" href="{{ '/teaching/' | relative_url }}">Teaching &amp; mentoring <span aria-hidden="true">↗</span></a>
+  </div>
+</section>
