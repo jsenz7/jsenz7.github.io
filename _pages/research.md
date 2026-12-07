@@ -5,6 +5,7 @@ permalink: /research/
 nav_key: research
 description: Sen Zhang’s research in smart textiles, digital fabrication, wearable rehabilitation, and soft robotics.
 ---
+
 <header class="page-intro">
   <h1>Research</h1>
   <p class="page-summary">How can fabric become an interface for sensing, feedback, and movement? I use textile manufacturing and soft materials to build wearable systems that respond to the body. At Washington State University, I work on smart textiles for Physical AI and telehealth.</p>

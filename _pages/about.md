@@ -4,6 +4,7 @@ title: About
 permalink: /
 nav_key: home
 ---
+
 <section class="hero" aria-labelledby="home-title">
   <div class="hero-copy">
     <p class="eyebrow">{{ site.data.faculty.appointment.title }} · {{ site.data.faculty.appointment.institution }}</p>

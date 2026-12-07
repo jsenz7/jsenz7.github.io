@@ -14,6 +14,7 @@ nav_key: publications
 
 {% assign years = site.data.faculty_publications | group_by: 'year' %}
 {% for group in years %}
+
 <section class="publication-year" aria-labelledby="publications-{{ group.name }}">
   <h2 class="section-heading" id="publications-{{ group.name }}">{{ group.name }}</h2>
   <ul class="publication-list">

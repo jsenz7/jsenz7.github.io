@@ -35,6 +35,7 @@ jobs:
       - name: Link Checker 🔗
         uses: lycheeverse/lychee-action@v2.0.2
         with:
+          lycheeVersion: v0.24.2
           fail: true
           # only check local links
           args: --offline --root-dir '${{ github.workspace }}/_site' --index-files index.html --no-progress '_site/**/*.html'

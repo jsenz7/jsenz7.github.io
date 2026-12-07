@@ -3,7 +3,9 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>{% if page.nav_key == 'home' %}{{ site.title }} | Smart Textiles and Soft Robotics{% else %}{{ page.title }} | {{ site.title }}{% endif %}</title>
+    <title>
+      {% if page.nav_key == 'home' %}{{ site.title }} | Smart Textiles and Soft Robotics{% else %}{{ page.title }} | {{ site.title }}{% endif %}
+    </title>
     {% assign description = page.description | default: site.description %}
     <meta name="description" content="{{ description | escape }}">
     <link rel="canonical" href="{{ page.canonical_path | default: page.url | absolute_url }}">
@@ -18,14 +20,25 @@
     {% endif %}
     <link rel="stylesheet" href="{{ '/assets/faculty/site.css' | relative_url }}">
   </head>
-  <body{% if page.nav_key == 'home' %} class="home"{% endif %}>
+  <body
+    {% if page.nav_key == 'home' %}
+      class="home"
+    {% endif %}
+  >
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
       <div class="wrap header-inner">
         <a class="wordmark" href="{{ '/' | relative_url }}">{{ site.title }}</a>
         <nav class="site-nav" aria-label="Main navigation">
           {% for item in site.data.faculty.navigation %}
-            <a href="{{ item.url | relative_url }}"{% if page.nav_key == item.key %} aria-current="page"{% endif %}>{{ item.label }}</a>
+            <a
+              href="{{ item.url | relative_url }}"
+              {% if page.nav_key == item.key %}
+                aria-current="page"
+              {% endif %}
+            >
+              {{- item.label -}}
+            </a>
           {% endfor %}
         </nav>
       </div>
