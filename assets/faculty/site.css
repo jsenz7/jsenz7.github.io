@@ -179,10 +179,6 @@ section[id] {
   line-height: 1.5;
   text-transform: uppercase;
 }
-.hero .eyebrow {
-  margin-bottom: 1.05rem;
-  text-wrap: balance;
-}
 .hero-statement {
   max-width: 17ch;
   margin-top: 1.05rem;

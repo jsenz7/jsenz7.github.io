@@ -7,7 +7,6 @@ nav_key: home
 
 <section class="hero" aria-labelledby="home-title">
   <div class="hero-copy">
-    <p class="eyebrow">{{ site.data.faculty.appointment.title }} · {{ site.data.faculty.appointment.institution }}</p>
     <h1 id="home-title">Sen Zhang</h1>
     <p class="hero-statement">Applied researcher of all-textile sensors and actuators for Physical AI and telehealth.</p>
     <p class="hero-bio">I combine digital knitting, functional materials, and wearable electronics to build systems that sense movement and deliver tactile feedback.</p>
@@ -79,7 +78,8 @@ nav_key: home
 <section class="home-section background" aria-labelledby="background-title">
   <h2 id="background-title">Background</h2>
   <div>
-    <p>Before joining Washington State University, I was a Postdoctoral Scholar in the University of Washington’s <a href="{{ site.data.faculty.lab }}">Wearable Intelligence Lab</a>, where I worked with Prof. Yiyue Luo, and a Postdoctoral Entrepreneurship Fellow at UW CoMotion. I earned my Ph.D. in Fiber and Polymer Science at NC State’s Wilson College of Textiles, where I worked with Prof. Xiaomeng Fang.</p>
+    <p class="eyebrow">{{ site.data.faculty.appointment.title }} · {{ site.data.faculty.appointment.institution }}</p>
+    <p>I was previously a Postdoctoral Scholar in the University of Washington’s <a href="{{ site.data.faculty.lab }}">Wearable Intelligence Lab</a> and a Postdoctoral Entrepreneurship Fellow at UW CoMotion. I earned my Ph.D. in Fiber and Polymer Science at NC State’s Wilson College of Textiles.</p>
     <p>My teaching and mentoring focus on hands-on textile fabrication, prototyping, and experimental design.</p>
     <a class="text-link" href="{{ '/teaching/' | relative_url }}">Teaching &amp; mentoring <span aria-hidden="true">↗</span></a>
   </div>
