@@ -79,7 +79,7 @@ nav_key: home
 <section class="home-section background" aria-labelledby="background-title">
   <h2 id="background-title">Background</h2>
   <div>
-    <p>Before joining Washington State University, I was a Postdoctoral Scholar in the University of Washington’s <a href="{{ site.data.faculty.lab }}">Wearable Intelligence Lab</a>, where I worked with Yiyue Luo, and a Postdoctoral Entrepreneurship Fellow at UW CoMotion. I earned my Ph.D. in Fiber and Polymer Science at NC State’s Wilson College of Textiles, where I worked with Xiaomeng Fang.</p>
+    <p>Before joining Washington State University, I was a Postdoctoral Scholar in the University of Washington’s <a href="{{ site.data.faculty.lab }}">Wearable Intelligence Lab</a>, where I worked with Prof. Yiyue Luo, and a Postdoctoral Entrepreneurship Fellow at UW CoMotion. I earned my Ph.D. in Fiber and Polymer Science at NC State’s Wilson College of Textiles, where I worked with Prof. Xiaomeng Fang.</p>
     <p>My teaching and mentoring focus on hands-on textile fabrication, prototyping, and experimental design.</p>
     <a class="text-link" href="{{ '/teaching/' | relative_url }}">Teaching &amp; mentoring <span aria-hidden="true">↗</span></a>
   </div>
