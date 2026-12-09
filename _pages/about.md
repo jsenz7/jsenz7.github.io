@@ -9,7 +9,7 @@ nav_key: home
   <div class="hero-copy">
     <h1 id="home-title">Sen Zhang</h1>
     <p class="hero-statement">Applied researcher of all-textile sensors and actuators for Physical AI and telehealth.</p>
-    <p class="hero-bio">I combine digital knitting, functional materials, and wearable electronics to build systems that sense movement and deliver tactile feedback.</p>
+    <p class="hero-bio">I combine digital fabrication (3D printing, knitting, and weaving), functional materials, and wearable electronics to build systems that sense movement and deliver tactile feedback.</p>
     <div class="hero-actions">
       <a class="button" href="{{ '/cv/' | relative_url }}">View CV <span aria-hidden="true">↗</span></a>
       <a class="text-link" href="{{ site.data.faculty.scholar | escape }}">Google Scholar <span aria-hidden="true">↗</span></a>
