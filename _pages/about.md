@@ -8,12 +8,13 @@ nav_key: home
 <section class="hero" aria-labelledby="home-title">
   <div class="hero-copy">
     <h1 id="home-title">Sen Zhang</h1>
-    <p class="hero-statement">Applied researcher of all-textile sensors and actuators for Physical AI and telehealth.</p>
-    <p class="hero-bio">I combine digital fabrication (3D printing, knitting, and weaving), functional materials, and wearable electronics to build systems that sense movement and deliver tactile feedback.</p>
+    <p class="hero-role">{{ site.data.faculty.appointment.title }} · {{ site.data.faculty.appointment.institution }}</p>
+    <p class="hero-statement">I design clothing that senses movement and gives tactile feedback.</p>
+    <p class="hero-bio">I use knitting, weaving, and 3D printing to build sensors and actuators into fabric. My research ranges from a sleeve that tracks rehabilitation exercises to fabrics that draw moisture away from the skin.</p>
     <div class="hero-actions">
-      <a class="button" href="{{ '/cv/' | relative_url }}">View CV <span aria-hidden="true">↗</span></a>
-      <a class="text-link" href="{{ site.data.faculty.scholar | escape }}">Google Scholar <span aria-hidden="true">↗</span></a>
-      <a class="text-link" href="{{ site.data.faculty.linkedin }}">LinkedIn <span aria-hidden="true">↗</span></a>
+      <a class="button" href="{{ '/cv/' | relative_url }}">View CV</a>
+      <a class="text-link" href="{{ site.data.faculty.scholar | escape }}">Google Scholar</a>
+      <a class="text-link" href="mailto:{{ site.data.faculty.email }}">Email me</a>
     </div>
   </div>
   <figure class="portrait">
@@ -24,7 +25,7 @@ nav_key: home
 <section class="home-section" aria-labelledby="research-title">
   <div class="section-heading">
     <h2 id="research-title">Selected research</h2>
-    <a class="text-link" href="{{ '/research/' | relative_url }}">All research <span aria-hidden="true">↗</span></a>
+    <a class="text-link" href="{{ '/research/' | relative_url }}">All research</a>
   </div>
   <div class="research-grid">
     <article class="project-feature">
@@ -36,8 +37,8 @@ nav_key: home
         <h3><a href="{{ site.data.faculty.magtex }}">MagTex</a></h3>
         <p>Machine-knitted magnetoactive textiles that sense motion and provide localized haptic feedback in the same fabric.</p>
         <div class="inline-links">
-          <a href="{{ site.data.faculty.magtex }}">Project <span aria-hidden="true">↗</span></a>
-          <a href="https://doi.org/10.1145/3746059.3747648">Paper <span aria-hidden="true">↗</span></a>
+          <a href="{{ site.data.faculty.magtex }}">Project</a>
+          <a href="https://doi.org/10.1145/3746059.3747648">Paper</a>
         </div>
       </div>
     </article>
@@ -46,13 +47,13 @@ nav_key: home
         <p class="eyebrow">Wearable rehabilitation</p>
         <h3><a href="{{ '/research/#multisensknit' | relative_url }}">MultiSensKnit</a></h3>
         <p>A knitted sleeve that combines muscle activity, tissue impedance, and joint-angle sensing for upper-limb rehabilitation assessment.</p>
-        <a class="text-link" href="{{ '/research/#multisensknit' | relative_url }}">Research overview <span aria-hidden="true">↗</span></a>
+        <a class="text-link" href="{{ '/research/#multisensknit' | relative_url }}">Research overview</a>
       </article>
       <article class="project-summary">
-        <p class="eyebrow">Soft robotics</p>
-        <h3><a href="{{ '/research/#soft-origami' | relative_url }}">Soft origami actuators</a></h3>
-        <p>3D-printed magnetic films drive foldable structures for untethered soft actuation.</p>
-        <a class="text-link" href="https://doi.org/10.1002/adfm.202516404">Paper <span aria-hidden="true">↗</span></a>
+        <p class="eyebrow">Textile science</p>
+        <h3><a href="{{ '/research/#fabric-performance' | relative_url }}">Cooling and moisture transport</a></h3>
+        <p>How can the structure of a fabric help move sweat away from the body while protecting skin from UV light?</p>
+        <a class="text-link" href="{{ '/research/#fabric-performance' | relative_url }}">Fabric studies</a>
       </article>
     </div>
   </div>
@@ -61,13 +62,13 @@ nav_key: home
 <section class="home-section" aria-labelledby="publications-title">
   <div class="section-heading">
     <h2 id="publications-title">Selected publications</h2>
-    <a class="text-link" href="{{ '/publications/' | relative_url }}">Publications <span aria-hidden="true">↗</span></a>
+    <a class="text-link" href="{{ '/publications/' | relative_url }}">Publications</a>
   </div>
   {% assign highlights = site.data.faculty_publications | where_exp: 'paper', 'paper.featured' | sort: 'featured' %}
   <ul class="publication-list">
     {% for paper in highlights %}
       <li class="publication-item">
-        <p class="publication-venue">{{ paper.venue }} · {{ paper.year }}</p>
+        <p class="publication-venue">{{ paper.venue | escape }} · {{ paper.year }}</p>
         <h3 class="publication-title"><a href="{{ paper.url }}">{{ paper.title | escape }}</a></h3>
         <p class="publication-authors">{{ paper.authors | escape | replace: 'Sen Zhang', '<strong>Sen Zhang</strong>' }}</p>
       </li>
@@ -78,9 +79,8 @@ nav_key: home
 <section class="home-section background" aria-labelledby="background-title">
   <h2 id="background-title">Background</h2>
   <div>
-    <p class="eyebrow">{{ site.data.faculty.appointment.title }} · {{ site.data.faculty.appointment.institution }}</p>
-    <p>I was previously a Postdoctoral Scholar in the University of Washington’s <a href="{{ site.data.faculty.lab }}">Wearable Intelligence Lab</a> and a Postdoctoral Entrepreneurship Fellow at UW CoMotion. I earned my Ph.D. in Fiber and Polymer Science at NC State’s Wilson College of Textiles.</p>
-    <p>My teaching and mentoring focus on hands-on textile fabrication, prototyping, and experimental design.</p>
-    <a class="text-link" href="{{ '/teaching/' | relative_url }}">Teaching &amp; mentoring <span aria-hidden="true">↗</span></a>
+    <p>I work with Hang Liu in the {{ site.data.faculty.appointment.department }} at {{ site.data.faculty.appointment.institution }}. My interests include smart apparel for fashion and interaction, sustainable approaches to digital manufacturing, and the influence of fiber and fabric structure on garment performance.</p>
+    <p>At the University of Washington, I was a Postdoctoral Scholar in the <a href="{{ site.data.faculty.lab }}">Wearable Intelligence Lab</a> and an Entrepreneurial Fellow. I earned my Ph.D. in Fiber and Polymer Science at NC State, where I studied <a href="{{ '/research/#soft-origami' | relative_url }}">origami actuators</a>.</p>
+    <a class="text-link" href="{{ '/teaching/' | relative_url }}">Teaching &amp; mentoring</a>
   </div>
 </section>

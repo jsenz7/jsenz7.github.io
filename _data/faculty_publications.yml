@@ -1,7 +1,14 @@
 # Newer publications first. Featured ranks determine the home page order.
+- title: TiO₂–CeO₂ composite coating intensifies falling-film DBD degradation of textile-derived C₁₂-BAC through enhanced utilization of plasma-generated oxidants
+  authors: Yiling Shi, Xu Zhao, Komal Zehra, Yi Liu, Yougang Dai, Lihui An, Jianli Liu, and Sen Zhang
+  venue: Separation and Purification Technology · Vol. 426, January 2027
+  year: 2027
+  url: https://doi.org/10.1016/j.seppur.2026.140874
+  note: Jianli Liu and Sen Zhang are the corresponding authors.
+
 - title: "KnitID: Machine-Knitted RFID Antennas for Battery-Free Authentication, Localization and Interaction"
   authors: Weiye Xu, Yue Xu, Devin Murphy, Sen Zhang, Te-Yen Wu, and Yiyue Luo
-  venue: ACM UIST (Companion Poster)
+  venue: ACM UIST Adjunct Proceedings · Poster
   year: 2026
   url: https://doi.org/10.1145/3830397.3841804
 
@@ -11,7 +18,14 @@
   year: 2026
   url: https://doi.org/10.1038/s41528-026-00663-0
   note: Devin Murphy, Sen Zhang, and Justin Yuhang Sun contributed equally.
-  featured: 3
+  featured: 2
+
+- title: Bioinspired Skin-Like Fabric for Highly Efficient Directional Liquid Transport and UV Protection
+  authors: Zehua Ren, Sen Zhang, Rongxiu Wang, Hongjing Di, Jianli Liu, and Hongbo Wang
+  venue: Fibers and Polymers
+  year: 2026
+  url: https://doi.org/10.1007/s12221-026-01517-2
+  note: Zehua Ren and Sen Zhang contributed equally.
 
 - title: Weft-Backed Cooling Fabric for Personal Thermal and Moisture Management
   authors: Ying Tang, Zehua Ren, Kai Huang, Sen Zhang, and Jianli Liu
@@ -19,17 +33,30 @@
   year: 2026
   url: https://doi.org/10.1021/acsami.6c12312
 
-- title: "MagBall: Magnetic Rollerball for Multi-Scale Contact Interactions on Diverse Surfaces"
-  authors: Chankyu (Charlie) Han, Yuxuan Miao, Sen Zhang, and Yiyue Luo
-  venue: ACM CHI
+- title: Silane coupling agents screening based on molecular dynamics simulations and sizing performance for enhancing interfacial bonding between polyurethanes and glass fibers
+  authors: Kuang Wang, Feiyang Huang, Yan Zhuo, Jiaqi Song, Lin Hou, Zhuangzhuang Sun, Jianli Liu, Yizheng Fu, Sen Zhang, and Bo Zhu
+  venue: Applied Surface Science
   year: 2026
-  url: https://doi.org/10.1145/3772318.3791366
+  url: https://doi.org/10.1016/j.apsusc.2026.166751
+  note: Sen Zhang and Bo Zhu are the corresponding authors.
 
 - title: Dual-driven magnetic nanocomposites enabling universal adsorption of perfluorocarboxylic acids (PFCAs) across ultrashort to long chains
   authors: Xu Zhao, Haodong Bi, Sen Zhang, Tingxia Wang, Lihui An, Bo Zhu, Hongbo Wang, and Jianli Liu
   venue: Journal of Colloid and Interface Science
   year: 2026
   url: https://doi.org/10.1016/j.jcis.2026.140139
+
+- title: "MagBall: Magnetic Rollerball for Multi-Scale Contact Interactions on Diverse Surfaces"
+  authors: Chankyu (Charlie) Han, Yuxuan Miao, Sen Zhang, and Yiyue Luo
+  venue: ACM CHI
+  year: 2026
+  url: https://doi.org/10.1145/3772318.3791366
+
+- title: Local microneedle delivery of calcium channel blockers for preventing abdominal adhesions
+  authors: Jiahui Chen, Junlang Li, Sen Zhang, Dashuai Zhu, Benjamin Yao, Xiaomeng Fang, Arielle Perez, Yuan Li, Martin W. King, and Ke Cheng
+  venue: Cell Biomaterials
+  year: 2026
+  url: https://doi.org/10.1016/j.celbio.2025.100251
 
 - title: "MagTex: Machine-Knitted Magnetoactive Textiles for Bidirectional Human-Machine Interface"
   authors: Sen Zhang, Yuxuan Miao, Jazlin Taylor, and Yiyue Luo
@@ -46,7 +73,21 @@
   venue: Advanced Functional Materials
   year: 2025
   url: https://doi.org/10.1002/adfm.202516404
-  featured: 2
+  cover_url: https://doi.org/10.1002/adfm.72513
+  featured: 3
+
+- title: "Molecular-level insights into the secondary per-and poly-fluoroalkyl substance (PFAS) in durable water repellent fabric: Generation, properties, and adsorption mechanism"
+  authors: Xu Zhao, Ge Dang, Sen Zhang, Kun Ma, Haodong Bi, Xiaoyong Huang, Bo Zhu, Lihui An, Hongbo Wang, and Jianli Liu
+  venue: "Colloids and Surfaces A: Physicochemical and Engineering Aspects"
+  year: 2025
+  url: https://doi.org/10.1016/j.colsurfa.2025.137524
+
+- title: Phytotoxicity Assessment of Electrochemically Anodic Oxidized Coordination Structures Dyeing Wastewater
+  authors: Haodong Bi, Sen Zhang, Kun Ma, Ying Wang, Lihui An, Qingbo Yang, and Jianli Liu
+  venue: Bulletin of Environmental Contamination and Toxicology
+  year: 2025
+  url: https://doi.org/10.1007/s00128-025-04121-x
+  note: Haodong Bi, Sen Zhang, and Kun Ma contributed equally.
 
 - title: Chemoenzymatic Synthesis of Epoxidized Cottonseed Oil as a Sustainable PVC Plasticizer
   authors: Chelan West, Caeden West, Sen Zhang, Xiaomeng Fang, Kenneth Greeson, Renuka Dhandapani, Mary Ankeny, Sonja Salmon, and Jialong Shen
@@ -59,18 +100,32 @@
   venue: Journal of Hazardous Materials
   year: 2025
   url: https://doi.org/10.1016/j.jhazmat.2025.137218
+  note: Xu Zhao, Sen Zhang, and Zhubing Hu contributed equally.
+
+- title: Dynamic mechanism and structural property analysis of microfluidic-obtained pea protein fiber
+  authors: Ren Li, Yulin Feng, Sen Zhang, Huijuan Zhang, Feiyue Ren, Jie Liu, and Jing Wang
+  venue: Journal of Food Engineering
+  year: 2025
+  url: https://doi.org/10.1016/j.jfoodeng.2024.112316
 
 - title: 3D-Printed Hydrogel Filter for Biocatalytic CO₂ Capture
   authors: Sen Zhang, Jialong Shen, Peiqi Zhang, Thomas B. H. Schroeder, Jiahui Chen, Casey Carnevale, Sonja Salmon, and Xiaomeng Fang
   venue: Advanced Materials Technologies
   year: 2024
   url: https://doi.org/10.1002/admt.202400025
+  cover_url: https://doi.org/10.1002/admt.202470087
 
 - title: "Plant protein fibers obtained by microfluidic spinning technology: An insight into the fabrication, characterization, and digestive characteristics"
   authors: Ren Li, Yulin Feng, Sen Zhang, Huijuan Zhang, and Jing Wang
   venue: Food Bioscience
   year: 2024
   url: https://doi.org/10.1016/j.fbio.2024.104248
+
+- title: "New Insights into the Electrochemical Oxidation of Copper Coordination Compounds: Phytotoxicity of Intermediates and Activation Mechanisms"
+  authors: Haodong Bi, Sen Zhang, Kun Ma, Ying Wang, Lihui An, Qingbo Qingbo, and Jianli Liu
+  venue: SSRN · Preprint
+  year: 2024
+  url: https://doi.org/10.2139/ssrn.4930398
 
 - title: Carbonic Anhydrase Enhanced UV-Crosslinked PEG-DA/PEO Extruded Hydrogel Flexible Filaments and Durable Grids for CO₂ Capture
   authors: Jialong Shen, Sen Zhang, Xiaomeng Fang, and Sonja Salmon
@@ -83,3 +138,9 @@
   venue: Gels
   year: 2022
   url: https://doi.org/10.3390/gels8080460
+
+- title: Preparation and absorbency research of cationic cellulose material
+  authors: Sen Zhang, Xiaojun Jin, Ziqi Xiang, Feng Qin, Qian Liang, Mengqi Liu, and Jianli Liu
+  venue: Textile Reports · No. 1, pp. 46–49, 54
+  year: 2018
+  note: CNKI:SUN:JSFA.0.2018-01-017

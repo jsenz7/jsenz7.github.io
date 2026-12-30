@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>
-      {% if page.nav_key == 'home' %}{{ site.title }} | Smart Textiles and Soft Robotics{% else %}{{ page.title }} | {{ site.title }}{% endif %}
+      {% if page.nav_key == 'home' %}{{ site.title }} | Smart Apparel and Textile Science{% else %}{{ page.title }} | {{ site.title }}{% endif %}
     </title>
     {% assign description = page.description | default: site.description %}
     <meta name="description" content="{{ description | escape }}">
@@ -53,6 +53,7 @@
           <p>{{ site.data.faculty.appointment.institution }} · {{ site.data.faculty.appointment.location }}</p>
         </div>
         <div class="footer-links">
+          <a href="mailto:{{ site.data.faculty.email }}">{{ site.data.faculty.email }}</a>
           <a href="{{ site.data.faculty.linkedin }}">LinkedIn</a>
           <a href="{{ site.data.faculty.scholar | escape }}">Google Scholar</a>
           <a href="{{ site.data.faculty.orcid }}">ORCID</a>
