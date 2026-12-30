@@ -7,10 +7,9 @@ nav_key: home
 
 <section class="hero" aria-labelledby="home-title">
   <div class="hero-copy">
-    <h1 id="home-title">Sen Zhang</h1>
-    <p class="hero-role">{{ site.data.faculty.appointment.title }} · {{ site.data.faculty.appointment.institution }}</p>
-    <p class="hero-statement">I design clothing that senses movement and gives tactile feedback.</p>
-    <p class="hero-bio">I use knitting, weaving, and 3D printing to build sensors and actuators into fabric. My research ranges from a sleeve that tracks rehabilitation exercises to fabrics that draw moisture away from the skin.</p>
+    <h1 id="home-title">Sen Zhang, PhD</h1>
+    <p class="hero-statement">I design smart clothing that senses movement and gives tactile feedback.</p>
+    <p class="hero-bio">I use knitting, weaving, and 3D printing to fabricate all-textile sensors and actuators into fabric. My research ranges from a sleeve that tracks rehabilitation exercises to fabrics that draw moisture away from the skin.</p>
     <div class="hero-actions">
       <a class="button" href="{{ '/cv/' | relative_url }}">View CV</a>
       <a class="text-link" href="{{ site.data.faculty.scholar | escape }}">Google Scholar</a>
