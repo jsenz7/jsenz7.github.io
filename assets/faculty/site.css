@@ -179,9 +179,16 @@ section[id] {
   line-height: 1.5;
   text-transform: uppercase;
 }
+.hero-role {
+  margin-top: 0.55rem;
+  color: var(--ink);
+  font-weight: 600;
+  text-wrap: balance;
+}
 .hero-statement {
-  max-width: 17ch;
-  margin-top: 1.05rem;
+  max-width: 22ch;
+  margin-top: 1.45rem;
+  text-wrap: balance;
   color: var(--accent);
   font: 400 clamp(1.95rem, 3.45vw, 3.35rem) / 1.09 var(--serif);
   letter-spacing: -0.045em;
@@ -216,18 +223,13 @@ section[id] {
   background: var(--ink);
 }
 .text-link,
-.inline-links a {
+.inline-links a:not(.button) {
   display: inline-block;
   color: var(--accent);
   font-size: 0.9rem;
   font-weight: 700;
   text-decoration: underline;
   text-decoration-color: #8ba69a;
-}
-.text-link span,
-.inline-links a span {
-  display: inline-block;
-  margin-inline-start: 0.15rem;
 }
 .portrait {
   width: 100%;
@@ -336,6 +338,11 @@ section[id] {
   margin-top: 0;
   font-size: 0.93rem;
 }
+.publication-note {
+  margin-top: 0.25rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
 .publication-item .inline-links {
   margin-top: 0.4rem;
 }
@@ -362,9 +369,19 @@ section[id] {
   max-width: 57ch;
   font-size: clamp(1.06rem, 2.35vw, 1.33rem);
 }
-.page-intro a.button,
+.cv-actions,
 .page-intro > .text-link {
   margin-top: 1.15rem;
+}
+.section-links {
+  margin-top: 1.5rem;
+  gap: 0.55rem 1.4rem;
+}
+.section-links a {
+  padding-block: 0.2rem;
+}
+h2[id] {
+  scroll-margin-top: 1.75rem;
 }
 .content-section + .content-section,
 .publication-year + .publication-year {
@@ -374,6 +391,12 @@ section[id] {
 .publication-year h2 {
   margin-bottom: 1.1rem;
 }
+.content-section .section-heading {
+  margin-bottom: 0;
+}
+.proposal-note {
+  margin-top: 1.2rem;
+}
 .content-section > p:not(.eyebrow) {
   max-width: 73ch;
 }
@@ -381,8 +404,13 @@ section[id] {
   margin-bottom: 0.55rem;
 }
 .entry-item h3 {
-  font-size: 1.25rem;
+  font-size: 1.4rem;
   margin: 0 0 0.4rem;
+}
+.entry-meta,
+.publication-venue {
+  font-size: 0.8rem;
+  letter-spacing: 0.06em;
 }
 .entry-item p + h3 {
   margin-top: 0.35rem;
@@ -409,6 +437,17 @@ section[id] {
 }
 .research-project > .inline-links {
   margin-top: 1rem;
+}
+
+@media (min-width: 900px) {
+  .publication-year {
+    display: grid;
+    grid-template-columns: 1fr 6fr;
+    gap: 2rem;
+  }
+  .publication-year h2 {
+    align-self: start;
+  }
 }
 
 @media (max-width: 800px) {
@@ -457,6 +496,9 @@ section[id] {
   }
   .hero-actions {
     gap: 0.65rem 1.05rem;
+  }
+  .section-links {
+    gap: 0.4rem 0.8rem;
   }
   .portrait {
     justify-self: start;
